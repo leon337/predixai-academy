@@ -71,6 +71,13 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <div className="shell footer-inner">
           <strong>PredixAI Academy</strong>
           <span>Aprendizagem visual, técnica e aplicável.</span>
+          <a
+            href="https://wa.me/5581979117405?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20PredixAI%20Academy."
+            target="_blank"
+            rel="noreferrer"
+          >
+            Falar no WhatsApp
+          </a>
         </div>
       </footer>
     </>
